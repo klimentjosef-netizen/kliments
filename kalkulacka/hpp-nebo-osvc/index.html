@@ -9,7 +9,7 @@
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Outfit:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta property="og:title" content="Kalkulačka HPP, nebo OSVČ 2026">
 <meta property="og:description" content="HPP, nebo faktura? Spočítejte si, co vám zůstane víc. Pravidla pro rok 2026.">
@@ -35,8 +35,8 @@
 .kx-inner { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 32px; align-items: start; }
 .kx-card { background: white; border: 1px solid var(--border-light); border-radius: 20px; padding: 32px; }
 .kx-step + .kx-step { margin-top: 30px; padding-top: 28px; border-top: 1px solid var(--border-light); }
-.kx-step-h { display: flex; align-items: baseline; gap: 12px; margin: 0 0 18px; font-family: 'Lora', Georgia, serif; font-weight: 400; font-size: 1.2rem; color: var(--ink); }
-.kx-step-h span { font-family: 'Outfit', sans-serif; font-size: 0.75rem; letter-spacing: 0.16em; color: var(--rose-deep); }
+.kx-step-h { display: flex; align-items: baseline; gap: 12px; margin: 0 0 18px; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 1.5rem; color: var(--ink); }
+.kx-step-h span { font-family: 'Geist', sans-serif; font-size: 0.75rem; letter-spacing: 0.16em; color: var(--rose-deep); }
 .kx-note { margin: -8px 0 16px; font-size: 0.8rem; color: var(--mid); opacity: 0.75; }
 .kx-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 18px; }
 .kx-f { display: flex; flex-direction: column; gap: 6px; }
@@ -71,9 +71,9 @@
 .kx-res { position: sticky; top: 96px; display: flex; flex-direction: column; gap: 16px; }
 .kx-win { background: linear-gradient(180deg, var(--ink) 0%, #2a2018 100%); color: var(--sand-light); border-radius: 20px; padding: 30px 32px; }
 .kx-win-l { font-size: .75rem; letter-spacing: .18em; text-transform: uppercase; color: var(--rose-pale); margin: 0 0 10px; }
-.kx-win-name { font-family: 'Lora', Georgia, serif; font-size: 1.5rem; line-height: 1.2; margin: 0 0 16px; text-wrap: balance; }
-.kx-win-num { font-family: 'Lora', Georgia, serif; font-size: 2.6rem; line-height: 1; margin: 0; font-variant-numeric: tabular-nums; }
-.kx-win-num small { font-family: 'Outfit', sans-serif; font-size: 0.85rem; color: rgba(250,244,237,.6); margin-left: 6px; }
+.kx-win-name { font-family: 'Instrument Serif', Georgia, serif; font-size: 1.9rem; line-height: 1.2; margin: 0 0 16px; text-wrap: balance; }
+.kx-win-num { font-family: 'Instrument Serif', Georgia, serif; font-size: 3.1rem; line-height: 1; margin: 0; font-variant-numeric: tabular-nums; }
+.kx-win-num small { font-family: 'Geist', sans-serif; font-size: 0.85rem; color: rgba(250,244,237,.6); margin-left: 6px; }
 .kx-win-diff { margin: 14px 0 0; font-size: 0.95rem; color: var(--rose-pale); }
 .kx-win-row { display: flex; justify-content: space-between; gap: 16px; margin-top: 22px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.1); font-size: 0.88rem; color: rgba(250,244,237,.7); }
 .kx-win-row b { font-weight: 400; color: white; font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -82,7 +82,7 @@
 .kx-hint.warn { border-left-color: #c0842f; background: #fdf6ea; }
 .kx-hint b { color: var(--ink); font-weight: 500; }
 .kx-lock { background: white; border: 1px solid var(--border-light); border-radius: 20px; padding: 26px 28px; }
-.kx-lock-h { font-family: 'Lora', Georgia, serif; font-size: 1.2rem; color: var(--ink); margin: 0 0 6px; }
+.kx-lock-h { font-family: 'Instrument Serif', Georgia, serif; font-size: 1.5rem; color: var(--ink); margin: 0 0 6px; }
 .kx-lock-lead { font-size: 0.86rem; color: var(--mid); opacity: .8; margin: 0 0 18px; }
 .kx-bars { position: relative; display: flex; flex-direction: column; gap: 8px; margin-bottom: 20px; }
 .kx-bars-inner { filter: blur(5px); display: flex; flex-direction: column; gap: 8px; user-select: none; }
@@ -122,8 +122,8 @@
 .kx-cta .btn-rose.is-secondary { background: transparent; color: var(--ink); border: 1.5px solid var(--border); box-shadow: none; }
 .kx-full { max-width: 1180px; margin: 32px auto 0; background: white; border: 1px solid var(--border-light); border-radius: 20px; padding: 40px; scroll-margin-top: 90px; }
 .kx-full-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; flex-wrap: wrap; margin-bottom: 8px; }
-.kx-full h2 { font-family: 'Lora', Georgia, serif; font-weight: 400; font-size: 1.7rem; color: var(--ink); margin: 0; }
-.kx-full h3 { font-family: 'Lora', Georgia, serif; font-weight: 400; font-size: 1.25rem; color: var(--ink); margin: 36px 0 12px; }
+.kx-full h2 { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 2.2rem; color: var(--ink); margin: 0; }
+.kx-full h3 { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 1.6rem; color: var(--ink); margin: 36px 0 12px; }
 .kx-full p, .kx-full li { font-size: .92rem; line-height: 1.65; color: var(--ink-soft); }
 .kx-full .kx-badge { display: inline-block; font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; padding: 5px 12px; border-radius: 100px; background: #e7f2ea; color: #2f7a4f; }
 .kx-tw { overflow-x: auto; }
@@ -152,7 +152,7 @@
 }
 @media (prefers-reduced-motion: reduce) { #kx-mob { transition: none; } }
 .kx-about { max-width: 1180px; margin: 56px auto 0; display: grid; grid-template-columns: 1fr 1fr; gap: 32px; font-size: .88rem; line-height: 1.7; color: var(--ink-soft); }
-.kx-about h2 { font-family: 'Lora', Georgia, serif; font-weight: 400; font-size: 1.2rem; color: var(--ink); margin: 0 0 10px; }
+.kx-about h2 { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 1.55rem; color: var(--ink); margin: 0 0 10px; }
 .kx-about ul { margin: 0; padding-left: 18px; }
 .kx-mob { display: none; }
 @media (max-width: 1024px) {
@@ -167,8 +167,8 @@
   .kx-mob[hidden] { display: flex !important; transform: translateY(140%); opacity: 0; pointer-events: none; }
   .kx-mob-txt { display: flex; flex-direction: column; min-width: 0; flex: 1; }
   .kx-mob-l { font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--rose-pale); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .kx-mob-n { font-family: 'Lora', Georgia, serif; font-size: 1.15rem; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
-  .kx-mob-n small { font-family: 'Outfit', sans-serif; font-size: .75rem; color: rgba(250,244,237,.65); }
+  .kx-mob-n { font-family: 'Instrument Serif', Georgia, serif; font-size: 1.4rem; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
+  .kx-mob-n small { font-family: 'Geist', sans-serif; font-size: .75rem; color: rgba(250,244,237,.65); }
   .kx-mob-go { flex-shrink: 0; font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--rose-pale); }
   .kx { padding: 0 32px 80px; }
   .kx-inner { grid-template-columns: 1fr; }

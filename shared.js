@@ -71,6 +71,12 @@
     window.addEventListener('resize', () => { if (window.innerWidth > 900 && !menu.hidden) setOpen(false); });
   }
 
+  // HLAVIČKA NAD TMAVÝM ÚVODEM: nahoře průhledná, po posunu plná (styl podle třídy scrolled na <html>)
+  const root = document.documentElement;
+  const onScroll = () => root.classList.toggle('scrolled', window.scrollY > 24);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
   // PATIČKA (podstránky)
   const footerEl = document.getElementById('shared-footer');
   if (footerEl) {

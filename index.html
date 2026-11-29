@@ -9,7 +9,7 @@
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Outfit:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="/josef.webp" type="image/webp">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta property="og:title" content="Kliments · Účetnictví a finanční řízení pro firmy">
@@ -158,16 +158,29 @@
       </ul>
       <div class="hero-actions">
         <a href="#contact" class="btn-rose">Domluvit úvodní schůzku</a>
-        <span class="hero-note">Schůzka je nezávazná.</span>
+        <a href="/klientsky-portal/" class="btn-ghost">Jak funguje portál</a>
       </div>
+      <span class="hero-note">Schůzka je nezávazná.</span>
     </div>
-    <figure class="hero-portrait">
-      <picture>
-        <source srcset="/josef.webp" type="image/webp">
-        <img src="/josef.png" alt="Josef Kliment" width="341" height="512" fetchpriority="high">
-      </picture>
-      <figcaption><strong>Josef Kliment</strong>Účetní a&nbsp;finanční ředitel, Ostrava</figcaption>
-    </figure>
+    <div class="hero-stage">
+      <figure class="hero-portrait">
+        <picture>
+          <source srcset="/josef.webp" type="image/webp">
+          <img src="/josef.png" alt="Josef Kliment" width="341" height="512" fetchpriority="high">
+        </picture>
+        <figcaption><strong>Josef Kliment</strong>Účetní a&nbsp;finanční ředitel, Ostrava</figcaption>
+      </figure>
+      <figure class="kx-live kx-float" aria-label="Ukázka živého přehledu v portálu s vymyšlenými čísly">
+        <div class="kx-live-top"><span>Váš živý přehled</span><span class="kx-live-state">dnes v&nbsp;8:00</span></div>
+        <dl class="kx-live-grid">
+          <div class="kx-tile hot"><dt>DPH za září</dt><dd><b data-counter-target="48214" data-counter-suffix="&nbsp;Kč">48&nbsp;214&nbsp;Kč</b><small>k&nbsp;odvodu do 25. 10.</small></dd></div>
+          <div class="kx-tile"><dt>Daňový základ 2026</dt><dd><b data-counter-target="1236480" data-counter-suffix="&nbsp;Kč">1&nbsp;236&nbsp;480&nbsp;Kč</b><small>předběžně z&nbsp;dokladů</small></dd></div>
+          <div class="kx-tile"><dt>Neuhrazené faktury</dt><dd><b data-counter-target="86950" data-counter-suffix="&nbsp;Kč">86&nbsp;950&nbsp;Kč</b><small>1 po splatnosti</small></dd></div>
+          <div class="kx-tile"><dt>Chybí doklady</dt><dd><b>2</b><small>platby bez dokladu</small></dd></div>
+        </dl>
+        <figcaption>Ukázka z&nbsp;portálu, čísla jsou vymyšlená.</figcaption>
+      </figure>
+    </div>
   </div>
 
   <!-- 2 · DŮKAZY -->
@@ -183,7 +196,7 @@
 </section>
 
 <!-- 3 · DVĚ SLUŽBY -->
-<section class="section section-white" id="sluzby" aria-labelledby="sluzby-h">
+<section class="section" id="sluzby" aria-labelledby="sluzby-h">
   <div class="container">
     <div class="section-head section-head-split">
       <div>
@@ -206,7 +219,7 @@
           <a href="/sluzby/ucetnictvi/" class="btn-ghost">Více o&nbsp;účetnictví</a>
         </div>
       </article>
-      <article class="svc reveal d1" id="cfo-na-volne-noze">
+      <article class="svc svc-dark reveal d1" id="cfo-na-volne-noze">
         <p class="svc-label">Finanční ředitel na volné noze</p>
         <h3 class="svc-title">Firma s&nbsp;čísly pod kontrolou, každý měsíc</h3>
         <ul class="check-list">
@@ -224,44 +237,30 @@
 </section>
 
 <!-- 4 · JAK TO FUNGUJE + PORTÁL -->
-<section class="section" id="jak-to-funguje" aria-labelledby="howto-h">
+<section class="section section-white" id="jak-to-funguje" aria-labelledby="howto-h">
   <div class="container">
-    <div class="section-head split-head">
+    <div class="section-head">
       <p class="s-eyebrow">Jak to funguje</p>
       <h2 class="s-h2" id="howto-h">Doklady pošlete, čísla uvidíte, o&nbsp;zbytek se postarám</h2>
     </div>
-  </div>
-  <div class="container split">
-    <div class="reveal">
-      <ol class="steps">
-        <li><strong>Doklady.</strong> Faktury, účtenky a&nbsp;výpisy pošlete e-mailem, nebo je nahrajete v&nbsp;portálu. Nic nevyplňujete.</li>
-        <li><strong>Zaúčtování.</strong> Doklady zpracujeme, spárujeme s&nbsp;platbami na účtu a&nbsp;zaúčtujeme. Když je potřeba vaše rozhodnutí, zeptáme se.</li>
-        <li><strong>Přehled v&nbsp;portálu.</strong> Na mobilu i&nbsp;v&nbsp;počítači průběžně vidíte předběžné DPH, daňový základ, neuhrazené faktury a&nbsp;doklady, které ještě chybí.</li>
-        <li><strong>Rozhodnutí.</strong> Nad stejnými čísly pracuje finanční řízení. Žádné předávání podkladů mezi účetní a&nbsp;poradcem.</li>
-      </ol>
-      <a href="/klientsky-portal/" class="text-link">Jak funguje klientský portál</a>
-    </div>
-    <figure class="kx-live reveal d1" aria-label="Ukázka živého přehledu v portálu s vymyšlenými čísly">
-      <div class="kx-live-top"><span>Váš živý přehled</span><span class="kx-live-state">dnes v&nbsp;8:00</span></div>
-      <dl class="kx-live-grid">
-        <div class="kx-tile hot"><dt>DPH za září</dt><dd><b data-counter-target="48214" data-counter-suffix="&nbsp;Kč">48&nbsp;214&nbsp;Kč</b><small>k&nbsp;odvodu do 25. 10.</small></dd></div>
-        <div class="kx-tile"><dt>Daňový základ 2026</dt><dd><b data-counter-target="1236480" data-counter-suffix="&nbsp;Kč">1&nbsp;236&nbsp;480&nbsp;Kč</b><small>předběžně z&nbsp;dokladů</small></dd></div>
-        <div class="kx-tile"><dt>Neuhrazené faktury</dt><dd><b data-counter-target="86950" data-counter-suffix="&nbsp;Kč">86&nbsp;950&nbsp;Kč</b><small>1 po splatnosti</small></dd></div>
-        <div class="kx-tile"><dt>Chybí doklady</dt><dd><b>2</b><small>platby bez dokladu</small></dd></div>
-      </dl>
-      <figcaption>Ukázka z&nbsp;portálu, čísla jsou vymyšlená.</figcaption>
-    </figure>
+    <ol class="steps steps-cards reveal">
+      <li><strong>Doklady</strong> Faktury, účtenky a&nbsp;výpisy pošlete e-mailem, nebo je nahrajete v&nbsp;portálu. Nic nevyplňujete.</li>
+      <li><strong>Zaúčtování</strong> Doklady zpracujeme, spárujeme s&nbsp;platbami na účtu a&nbsp;zaúčtujeme. Když je potřeba vaše rozhodnutí, zeptáme se.</li>
+      <li><strong>Přehled v&nbsp;portálu</strong> Na mobilu i&nbsp;v&nbsp;počítači průběžně vidíte předběžné DPH, daňový základ, neuhrazené faktury a&nbsp;doklady, které ještě chybí.</li>
+      <li><strong>Rozhodnutí</strong> Nad stejnými čísly pracuje finanční řízení. Žádné předávání podkladů mezi účetní a&nbsp;poradcem.</li>
+    </ol>
+    <a href="/klientsky-portal/" class="text-link">Jak funguje klientský portál</a>
   </div>
 </section>
 
 <!-- 5 · JEDNORÁZOVÉ PROJEKTY -->
-<section class="section section-white" id="projekty" aria-labelledby="projekty-h">
+<section class="section" id="projekty" aria-labelledby="projekty-h">
   <div class="container">
     <div class="section-head">
       <p class="s-eyebrow">Jednorázové projekty</p>
       <h2 class="s-h2" id="projekty-h">Když řešíte jedno konkrétní rozhodnutí</h2>
     </div>
-    <ul class="kx-rows reveal">
+    <ul class="proj-grid reveal">
       <li><a href="/sluzby/valuace/">
         <span class="kx-row-name">Valuace</span>
         <span class="kx-row-desc">Zjistěte tržní hodnotu svého podniku, abyste věděli, kde teď stojíte.</span>
@@ -291,7 +290,7 @@
 </section>
 
 <!-- 6 · PROČ JÁ -->
-<section class="section" id="projects" aria-labelledby="whyme-h">
+<section class="section section-dark" id="projects" aria-labelledby="whyme-h">
   <div class="container">
     <div class="whyme reveal">
       <picture class="whyme-photo">
@@ -356,7 +355,8 @@
 
 <!-- 8 · KONTAKT -->
 <section class="section" id="contact" aria-labelledby="contact-h">
-  <div class="container contact-grid">
+  <div class="container">
+  <div class="contact-panel contact-grid">
     <div class="contact-info reveal">
       <p class="s-eyebrow">Kontakt</p>
       <h2 class="s-h2" id="contact-h">Napište mi, do druhého dne se ozvu</h2>
@@ -398,6 +398,7 @@
       <p class="fgdpr">Odesláním souhlasíte se zpracováním osobních údajů pro účely zodpovězení vašeho dotazu. Data neposílám třetím stranám. <a href="/obchodni-podminky/">Zásady zpracování</a></p>
       <p class="lf-status" id="lf-status" role="status" aria-live="polite"></p>
     </form>
+  </div>
   </div>
 </section>
 

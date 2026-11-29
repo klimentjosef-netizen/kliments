@@ -80,8 +80,8 @@
     css.textContent = `
 .kx-cc { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 1000; max-width: 560px; margin: 0 auto;
   background: #1f1a18; color: #faf4ed; border-radius: 18px; padding: 22px 24px; box-shadow: 0 16px 40px rgba(31,26,24,.35);
-  font-family: 'Outfit', system-ui, sans-serif; font-size: .88rem; line-height: 1.55; }
-.kx-cc h2 { font-family: 'Lora', Georgia, serif; font-weight: 400; font-size: 1.15rem; margin: 0 0 8px; color: #faf4ed; }
+  font-family: 'Geist', system-ui, sans-serif; font-size: .88rem; line-height: 1.55; }
+.kx-cc h2 { font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: 1.45rem; margin: 0 0 8px; color: #faf4ed; }
 .kx-cc p { margin: 0 0 14px; color: rgba(250,244,237,.75); }
 .kx-cc a { color: #e8b7bd; }
 .kx-cc-volby { display: flex; flex-direction: column; gap: 10px; margin: 0 0 16px; }
