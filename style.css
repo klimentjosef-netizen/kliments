@@ -911,8 +911,19 @@ a.whyme-card .whyme-card-name::after { content: ' ↗'; font-family: var(--font-
 }
 @media (max-width: 900px) {
   .split, .kp-hero-split-inner { grid-template-columns: minmax(0, 1fr); }
-  .home-hero-grid { grid-template-columns: minmax(0, 1fr); }
-  .hero-stage { justify-self: start; max-width: 460px; margin-top: 8px; }
+  /* na mobilu fotka hned pod nadpisem, ať je vidět na první obrazovce */
+  .home-hero-grid { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
+  .home-hero-text { display: contents; }
+  .home-hero-text > .s-eyebrow { order: 1; }
+  .hero-h1 { order: 2; margin-bottom: 26px; }
+  .hero-stage { order: 3; align-self: flex-start; width: 100%; max-width: 460px; margin: 0 0 30px; padding-bottom: 0; }
+  /* fotka přes celou šířku, ukázka portálu pod ní a překryje jen spodek saka, obličej zůstane vidět */
+  .hero-portrait { width: 100%; aspect-ratio: 4 / 4.4; }
+  .kx-float { position: relative; left: auto; bottom: auto; width: calc(100% - 28px); max-width: none; margin: -84px auto 0; }
+  .hero-lead { order: 4; }
+  .hero-facts { order: 5; }
+  .hero-actions { order: 6; }
+  .home-hero .hero-note { order: 7; }
   .subpage-hero-inner.has-aside, .kontakt-hero .subpage-hero-inner.has-aside { grid-template-columns: minmax(0, 1fr); align-items: start; }
   .hero-aside { max-width: 520px; }
   .hero-aside-photo { max-width: 320px; }
@@ -956,9 +967,6 @@ a.whyme-card .whyme-card-name::after { content: ' ↗'; font-family: var(--font-
   .footer-links a, .footer-links button { padding: 12px 0; }
 }
 @media (max-width: 480px) {
-  .hero-stage { padding-bottom: 72px; }
-  .hero-portrait { width: 78%; }
-  .kx-float { width: 86%; }
   .kx-float .kx-tile { padding: 9px 10px; }
   .kx-float .kx-tile b { font-size: 15px; }
   .kx-float .kx-tile dt, .kx-float .kx-tile small { font-size: 11.5px; }
