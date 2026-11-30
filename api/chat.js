@@ -55,7 +55,7 @@ FINANČNÍ ŘÍZENÍ: CFO na volné noze (od 15 000 Kč/měsíc)
 
 Vstupní jednorázové služby:
 1. VALUACE (malý rozsah od 9 990 Kč, rozsáhlá od 39 900 Kč, rozšířená pro firmy 50 až 500 mil. Kč obratu od 79 900 Kč)
-   - Malý rozsah: malá firma s jednoduchým podnikáním (třeba odkup podílu mezi společníky), stručná písemná zpráva s cenovým rozpětím
+   - Malý rozsah: firma do 5 mil. Kč obratu s jednoduchým podnikáním (třeba odkup podílu mezi společníky), stručná písemná zpráva s cenovým rozpětím, hotovo do týdne od dodání podkladů
    - Cenové rozpětí, 8 kvalitativních dimenzí
    - Rizikové faktory, růstové scénáře
    - Investorský pohled s Exit Readiness Score
