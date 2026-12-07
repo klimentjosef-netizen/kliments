@@ -3,23 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Klientský portál Kliments · Vaše finanční kancelář v telefonu</title>
-<meta name="description" content="Klientský portál Kliments. Cashflow, výsledovka, daňový kalendář, chat. Vlastní webová aplikace, kterou jsem postavil pro klienty. České DPH, české daňové termíny.">
+<title>Klientský portál Kliments · Doklady, banka, DPH a přehled firmy na jednom místě</title>
+<meta name="description" content="Klientský portál Kliments: doklady stačí vyfotit, systém je přečte a zkontroluje, platby spáruje s bankou, spočítá DPH a ukáže, co chybí, co a kdy zaplatíte a jak se firmě daří. V mobilu i v počítači.">
 <link rel="canonical" href="https://www.kliments.cz/klientsky-portal/">
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<meta property="og:title" content="Klientský portál Kliments · Vaše finanční kancelář v telefonu">
-<meta property="og:description" content="Cashflow, výsledovka, daňový kalendář, chat. Vlastní webová aplikace, kterou jsem postavil pro klienty.">
+<meta property="og:title" content="Klientský portál Kliments · Doklady, banka, DPH a přehled firmy">
+<meta property="og:description" content="Doklady stačí vyfotit. Systém je přečte, spáruje s bankou, spočítá DPH a ukáže, co chybí a co a kdy zaplatíte.">
 <meta property="og:image" content="https://www.kliments.cz/og-image.jpg?v=3">
 <meta property="og:url" content="https://www.kliments.cz/klientsky-portal/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="cs_CZ">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Klientský portál Kliments · Vaše finanční kancelář v telefonu">
-<meta name="twitter:description" content="Cashflow, výsledovka, daňový kalendář, chat.">
+<meta name="twitter:title" content="Klientský portál Kliments">
+<meta name="twitter:description" content="Doklady, banka, DPH a přehled firmy na jednom místě. V mobilu i v počítači.">
 <meta name="twitter:image" content="https://www.kliments.cz/og-image.jpg?v=3">
 <link rel="stylesheet" href="/style.css">
 
@@ -28,21 +28,12 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Klientský portál Kliments",
-  "description": "Klientský portál pro finanční řízení. Cashflow projekce, výsledovka, daňový kalendář, chat s konzultantem.",
+  "description": "Portál pro účetnictví firmy: vytěžení a kontrola dokladů, párování plateb s bankou, DPH a kontrolní hlášení, přehled peněz a závazků, asistent účetní.",
   "url": "https://www.kliments.cz/klientsky-portal/",
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "Web · iOS · Android",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "CZK",
-    "description": "V ceně měsíční nebo jednorázové spolupráce."
-  },
-  "creator": {
-    "@type": "Person",
-    "name": "Josef Kliment",
-    "url": "https://www.kliments.cz/"
-  }
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CZK", "description": "V ceně každé spolupráce." },
+  "creator": { "@type": "Person", "name": "Josef Kliment", "url": "https://www.kliments.cz/" }
 }
 </script>
 
@@ -51,86 +42,12 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Je portál v ceně, nebo ho platím zvlášť?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Portál je v ceně každé spolupráce, jednorázové i měsíční. Když máte CFO (od 15 000 Kč/měsíc), Valuaci (od 9 990 Kč), Audit (14 900 Kč) nebo Startup kit (od 14 900 Kč), dostanete přístup automaticky. Žádné samostatné předplatné, žádný setup poplatek navíc."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Co když nemám účetnictví v Pohodě, ale v něčem jiném?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Importuji z Pohody, Money S3, FlexiBee, ABRA Flexi i z čistých CSV. Pokud máte něco exotického, mrkneme na export. Pro 95 % případů funguje import z CSV bankovních výpisů (ČSOB, KB, Air Bank, mBank, Fio, Raiffeisen, Revolut Business) bez ohledu na účetní systém."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Funguje portál v mobilu, nebo jen v počítači?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Funguje plnohodnotně v mobilu i na desktopu. Otevřete v Safari nebo Chromu na telefonu a všechny taby fungují stejně jako v počítači. Cashflow, výsledovka, daňový kalendář, chat, dokumenty. Nepotřebujete žádnou aplikaci ze store."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Jak je to s přihlášením a bezpečností dat?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Přihlášení e-mailem a heslem přes Supabase Auth (stejná infrastruktura, kterou používají i banky a fintech firmy). Data jsou uložena v EU (Frankfurt), šifrovaná na úrovni databáze, zálohovaná denně. Každý klient vidí pouze vlastní data · Row-Level Security na databázové úrovni."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Co když nejsem technický typ? Naučím se v tom?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Portál jsem stavěl pro majitele firem, ne pro IT lidi. Cashflow je graf s posuvníkem, výsledovka je tabulka, chat je chat. Pokud zvládnete e-mail a internetové bankovnictví, zvládnete portál. První přihlášení vám projdeme spolu · trvá to 15 minut."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Můžu si portál nejdřív prohlédnout, než se rozhodnu?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Na úvodní schůzce vám portál ukážu naživo na svém účtu. Projedeme cashflow, výsledovku, chat, daňový kalendář. Uvidíte konkrétní data konkrétního klienta (s jeho svolením a anonymizovaná) a poznáte, jestli vám to sedí dřív, než cokoli podepíšete."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Co když chci portál, ale nepotřebuji žádnou ze služeb?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Portál samostatně bez služby nenabízím. Není to SaaS produkt, je to nástroj, kterým s vámi pracuji. Bez měsíčního reportingu, valuace nebo auditu by byl portál prázdný dashboard. Nejmenší vstup je jednorázový Audit od 14 900 Kč nebo Startup kit od 14 900 Kč."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Co se stane s daty, když ukončíme spolupráci?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Před ukončením vám pošlu kompletní export všech dat · výkazy, cashflow, historie chatu, dokumenty. Buď XLSX a PDF, nebo strojový JSON pro nového finančního partnera. Účet v portálu zůstává aktivní ještě 90 dní pro případné dotazy. Pak data podle vašeho přání buď archivuji, nebo smazávám."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Je portál opravdu v ceně auditu za 14 900 Kč?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Ano. I u jednorázového Firemního auditu (14 900 Kč) nebo Startup kitu (14 900 Kč) dostanete přístup do portálu · všechny dashboardy, dokumenty, chat. Liší se rozsah dat: u jednorázovky nahrávám historii a předávám výstup, u CFO spolupráce aktualizuji každý měsíc."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Jak je to s GDPR a zpracováním dat?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Jsem zpracovatel vašich dat na základě smlouvy o zpracování osobních údajů, která je součástí každé spolupráce. Data uložena v EU, neprodávám je, neposkytuji třetím stranám, kromě případů, kdy mi to ukládá zákon (FÚ, ČSSZ při kontrole · ale to byste řešili stejně tak v Pohodě)."
-      }
-    }
+    { "@type": "Question", "name": "Je portál v ceně, nebo ho platím zvlášť?", "acceptedAnswer": { "@type": "Answer", "text": "Portál je v ceně každé spolupráce, u účetnictví i u finančního řízení. Žádné samostatné předplatné ani poplatek za zřízení." } },
+    { "@type": "Question", "name": "Jak doklady posílám?", "acceptedAnswer": { "@type": "Answer", "text": "Přeposláním e-mailem na sběrnou adresu vaší firmy, nebo nahráním v portálu, třeba jako fotku z mobilu. Doklad k platbě, u které chybí, nahrajete rovnou k ní." } },
+    { "@type": "Question", "name": "Musím si něco instalovat?", "acceptedAnswer": { "@type": "Answer", "text": "Ne. Portál běží v prohlížeči v mobilu i v počítači. První přihlášení projdeme spolu." } },
+    { "@type": "Question", "name": "Kdo doklady čte, umělá inteligence?", "acceptedAnswer": { "@type": "Answer", "text": "Doklady čte model Claude od společnosti Anthropic. Dostane jen samotný soubor a pokyny, k ničemu dalšímu přístup nemá. Každý doklad pak projdou automatické kontroly a potvrdí ho účetní." } },
+    { "@type": "Question", "name": "Kde jsou moje data a kdo je vidí?", "acceptedAnswer": { "@type": "Answer", "text": "Databáze a soubory jsou v datovém centru ve Frankfurtu (EU). Každá firma vidí jen svá data a hlídá to přímo databáze. Přihlášení si můžete zabezpečit dvoufázově kódem z telefonu." } },
+    { "@type": "Question", "name": "Co se stane s daty, když spolupráci ukončíme?", "acceptedAnswer": { "@type": "Answer", "text": "Dostanete export všech dat: originály dokladů, data v CSV a JSON a zprávy. Na vaši žádost pak firmu v portálu úplně smažeme." } }
   ]
 }
 </script>
@@ -139,486 +56,200 @@
 
 <div id="shared-nav"></div>
 
-<main>
+<main id="main">
 
-<section class="subpage-hero kp-hero kp-hero-split">
+<!-- ÚVOD -->
+<section class="subpage-hero kp-hero-split" aria-labelledby="kp-h">
   <div class="kp-hero-split-inner">
-
     <div class="kp-hero-text">
-      <div class="kp-hero-eyebrow">
-        <span class="kp-hero-eyebrow-dot"></span>
-        Klientský portál · kliments.cz/portal
-      </div>
-
-      <h1 class="subpage-hero-h1">
-        Svou firmu v&nbsp;číslech vidíte každý den, <em>ne jednou za rok.</em>
-      </h1>
-
-      <p class="subpage-hero-lead">
-        Klientský portál Kliments není šablona z&nbsp;internetu. Je to nástroj, který jsem postavil pro klienty, se kterými pracuji. Cashflow, valuace, daňový kalendář, chat. Na jedné adrese, kterou si otevřete kdykoli z&nbsp;telefonu.
-      </p>
-
+      <p class="kp-hero-eyebrow"><span class="kp-hero-eyebrow-dot"></span>Klientský portál · kliments.cz/portal</p>
+      <h1 class="subpage-hero-h1" id="kp-h">Doklad vyfotíte. <em>Zbytek uvidíte v&nbsp;portálu.</em></h1>
+      <p class="subpage-hero-lead">Portál jsem postavil pro vlastní klienty. Doklady přečte a&nbsp;zkontroluje, platby spáruje s&nbsp;bankou, spočítá DPH a&nbsp;na jedné stránce ukáže, co chybí, co a&nbsp;kdy zaplatíte a&nbsp;jak se firmě daří.</p>
       <div class="subpage-hero-ctas">
-        <a href="/#contact" class="btn-rose">Domluvit úvodní schůzku</a>
+        <a href="/kontakt/" class="btn-rose">Domluvit úvodní schůzku</a>
         <a href="/portal" class="btn-ghost">Už mám účet · Přihlásit se</a>
       </div>
-
-      <p class="kp-hero-note">
-        Portál je v&nbsp;ceně každé měsíční nebo jednorázové spolupráce. Žádné samostatné předplatné.
-      </p>
-
-      <ul class="kp-hero-trust">
-        <li><strong>60+</strong> klientů přes consulty.eu</li>
-        <li><strong>12 měsíců</strong> cashflow projekce dopředu</li>
-        <li><strong>~5 minut</strong> na otevření v&nbsp;mobilu</li>
-      </ul>
+      <p class="kp-hero-note">V&nbsp;ceně každé spolupráce. V&nbsp;mobilu i&nbsp;v&nbsp;počítači, bez instalace.</p>
     </div>
-
-    <div class="kp-hero-visual reveal d2">
-      <div class="kp-hero-browser">
-        <div class="kp-hero-chrome">
-          <div class="kp-hero-dots"><span></span><span></span><span></span></div>
-          <div class="kp-hero-url">kliments.cz/portal</div>
-        </div>
-        <div class="kp-hero-screen kp-hero-screen-live">
-          <figure class="kx-live kx-live-solo" aria-label="Ukázka živého přehledu v portálu s vymyšlenými čísly">
-            <div class="kx-live-top"><span>Váš živý přehled</span><span class="kx-live-state">dnes v&nbsp;8:00</span></div>
-            <dl class="kx-live-grid">
-              <div class="kx-tile hot"><dt>DPH za září</dt><dd><b>48&nbsp;214&nbsp;Kč</b><small>k&nbsp;odvodu do 25. 10.</small></dd></div>
-              <div class="kx-tile"><dt>Daňový základ 2026</dt><dd><b>1&nbsp;236&nbsp;480&nbsp;Kč</b><small>předběžně z&nbsp;dokladů</small></dd></div>
-              <div class="kx-tile"><dt>Neuhrazené faktury</dt><dd><b>86&nbsp;950&nbsp;Kč</b><small>1 po splatnosti</small></dd></div>
-              <div class="kx-tile"><dt>Chybí doklady</dt><dd><b>2</b><small>platby bez dokladu</small></dd></div>
-            </dl>
-            <figcaption>Ukázka z&nbsp;portálu · čísla jsou vymyšlená</figcaption>
-          </figure>
-        </div>
+    <figure class="shot reveal d1">
+      <div class="shot-frame">
+        <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>kliments.cz/portal</span></div>
+        <img src="/img/portal/klient-prehled-1600.webp" srcset="/img/portal/klient-prehled-900.webp 900w, /img/portal/klient-prehled-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 600px" width="1600" height="1000" fetchpriority="high" alt="Přehled firmy v portálu: co od vás potřebujeme, chybějící doklady k platbám, co a kdy zaplatíte">
       </div>
-    </div>
-
+      <figcaption>Skutečný portál, ukázková firma s&nbsp;vymyšlenými doklady.</figcaption>
+    </figure>
   </div>
 </section>
 
-<section class="sp-section kp-compare-section">
+<!-- CESTA DOKLADU -->
+<section class="sp-section" aria-labelledby="cesta-h">
   <div class="sp-content">
-    <p class="s-eyebrow">Jak to změní vaši práci</p>
-    <h2 class="sp-h2">
-      Spolupráce s&nbsp;externím CFO obvykle vypadá takhle.<br>
-      <em>U&nbsp;mě jinak.</em>
-    </h2>
+    <p class="s-eyebrow">Cesta dokladu</p>
+    <h2 class="sp-h2" id="cesta-h">Od fotky účtenky po přiznání k&nbsp;DPH</h2>
+    <ol class="flow reveal">
+      <li><strong>Pošlete doklad</strong>E-mailem na sběrnou adresu vaší firmy, nebo nahráním v&nbsp;portálu. Stačí fotka.<span class="kdo"><span>vy</span></span></li>
+      <li><strong>Systém ho přečte</strong>Dodavatele, data, částky a&nbsp;DPH po sazbách. Obvykle do pár minut od nahrání.<span class="kdo"><span class="sys">systém</span></span></li>
+      <li><strong>A&nbsp;zkontroluje</strong>IČO, výpočet DPH, duplicitu, měnu. Co nesedí, označí k&nbsp;posouzení.<span class="kdo"><span class="sys">systém</span></span></li>
+      <li><strong>Účetní ho potvrdí</strong>Projde, co kontrola označila. Když je potřeba vaše odpověď, zeptá se přímo u&nbsp;dokladu.<span class="kdo"><span>účetní</span></span></li>
+      <li><strong>Spáruje se s&nbsp;platbou</strong>Platby se symbolem a&nbsp;částkou se spárují samy. Platby bez dokladu uvidíte v&nbsp;přehledu.<span class="kdo"><span class="sys">systém</span><span>účetní</span></span></li>
+      <li><strong>DPH a&nbsp;účetnictví</strong>Doklad vstoupí do DPH, kontrolního hlášení a&nbsp;účetnictví. Přiznání podáme datovou schránkou.<span class="kdo"><span class="sys">systém</span><span>účetní</span></span></li>
+    </ol>
+  </div>
+</section>
 
-    <div class="kp-compare-grid">
+<!-- FUNKCE SE SNÍMKY -->
+<section class="sp-section sp-section-alt" aria-labelledby="funkce-h">
+  <div class="sp-content">
+    <h2 class="visually-hidden" id="funkce-h">Co v&nbsp;portálu uvidíte</h2>
 
-      <!-- LEVÝ: tradiční CFO -->
-      <div class="kp-compare-col kp-compare-trad reveal d1">
-        <div class="kp-compare-header">
-          <span class="kp-compare-label">Tradiční externí CFO</span>
-        </div>
-        <ul class="kp-compare-list">
-          <li>
-            <span class="kp-compare-icon kp-compare-icon-bad" aria-hidden="true">✗</span>
-            <div>
-              <strong>PDF reporty v&nbsp;e-mailu</strong>
-              Dorazí 10. dne v&nbsp;měsíci, nebo později. Pokud to účetní stihne. Týden hledáte ten z&nbsp;minulého kvartálu v&nbsp;archivu.
-            </div>
-          </li>
-          <li>
-            <span class="kp-compare-icon kp-compare-icon-bad" aria-hidden="true">✗</span>
-            <div>
-              <strong>Excel jako pracovní nástroj</strong>
-              Cashflow projekce v&nbsp;souboru, který si posíláte. Verze final_v3_revize_komentar.xlsx. Někdy se přepíše a&nbsp;nikdo neví, kdy.
-            </div>
-          </li>
-          <li>
-            <span class="kp-compare-icon kp-compare-icon-bad" aria-hidden="true">✗</span>
-            <div>
-              <strong>Otázka v&nbsp;9 večer = ticho do rána</strong>
-              „Můžu si vzít půjčku?" · odpověď přijde v&nbsp;pracovní době. Nedělní krize čekají na pondělí.
-            </div>
-          </li>
-          <li>
-            <span class="kp-compare-icon kp-compare-icon-bad" aria-hidden="true">✗</span>
-            <div>
-              <strong>Historie se ztrácí</strong>
-              Účetní odejde nebo změní formát. Nový začne od nuly. Při prodeji firmy za 3 roky honíte staré e-maily.
-            </div>
-          </li>
-          <li>
-            <span class="kp-compare-icon kp-compare-icon-bad" aria-hidden="true">✗</span>
-            <div>
-              <strong>České daně si hlídáte sami</strong>
-              DPH 25., daň 31.&nbsp;3., zálohy soc. a&nbsp;zdrav. Nic vás neupozorní, dokud nepřijde upomínka z&nbsp;FÚ.
-            </div>
-          </li>
+    <div class="frow reveal">
+      <div>
+        <p class="s-eyebrow">Přehled firmy</p>
+        <h3>Jak se vám daří, kolik máte a&nbsp;kdo vám dluží</h3>
+        <p>Výsledek hospodaření z&nbsp;dosavadních dokladů, peníze na účtech a&nbsp;kolik si z&nbsp;nich můžete bezpečně vybrat po zaplacení všeho, co víme. A&nbsp;kdo vám dluží, včetně faktur po splatnosti.</p>
+        <ul class="check-list">
+          <li>Výhled peněz po týdnech na 13 týdnů dopředu</li>
+          <li>Odhad daně z&nbsp;příjmů za rozběhnutý rok</li>
+          <li>Upozornění, když čísla nejsou úplná a&nbsp;proč</li>
         </ul>
       </div>
-
-      <!-- PRAVÝ: portál -->
-      <div class="kp-compare-col kp-compare-mine reveal d2">
-        <div class="kp-compare-header">
-          <span class="kp-compare-label">Klientský portál Kliments</span>
+      <figure class="shot">
+        <div class="shot-frame">
+          <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>Účetnictví</span></div>
+          <img src="/img/portal/klient-dari-1600.webp" srcset="/img/portal/klient-dari-900.webp 900w, /img/portal/klient-dari-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 680px" width="1600" height="1000" loading="lazy" alt="Výsledek hospodaření, peníze na účtech, co si můžete vybrat a kdo vám dluží">
         </div>
-        <ul class="kp-compare-list">
-          <li>
-            <span class="kp-compare-icon kp-compare-icon-good" aria-hidden="true">✓</span>
-            <div>
-              <strong>Reporty živé v&nbsp;portálu</strong>
-              Otevřete portál a&nbsp;vidíte aktuální stav. Měsíční reporting do 15. dne. Žádné PDF, žádné stahování, žádné hledání v&nbsp;archivu.
-            </div>
-          </li>
-          <li>
-            <span class="kp-compare-icon kp-compare-icon-good" aria-hidden="true">✓</span>
-            <div>
-              <strong>Cashflow přímo v&nbsp;aplikaci</strong>
-              12 měsíců dopředu. Posunete sliderem „přidat klienta" nebo „změnit ceny o&nbsp;5&nbsp;%" a&nbsp;vidíte dopad na EBITDA okamžitě. Žádný Excel.
-            </div>
-          </li>
-          <li>
-            <span class="kp-compare-icon kp-compare-icon-good" aria-hidden="true">✓</span>
-            <div>
-              <strong>Chat s&nbsp;odpovědí do 24 hodin</strong>
-              Otázka v&nbsp;9 večer? Pošlete ji v&nbsp;portálu. Většinou odpovídám dřív. Historie chatu zůstává navždy.
-            </div>
-          </li>
-          <li>
-            <span class="kp-compare-icon kp-compare-icon-good" aria-hidden="true">✓</span>
-            <div>
-              <strong>Všechno na jednom místě, navždy</strong>
-              Výkazy, valuace, smlouvy, daňová přiznání, moje poznámky. Když přijde kupec za 3 roky, máte data room z&nbsp;minuty.
-            </div>
-          </li>
-          <li>
-            <span class="kp-compare-icon kp-compare-icon-good" aria-hidden="true">✓</span>
-            <div>
-              <strong>Český daňový kalendář automaticky</strong>
-              Portál podle vaší formy (s.r.o./OSVČ) a&nbsp;plátcovství DPH sám generuje termíny. Brzy splatné svítí. Po zaplacení odškrtnete a&nbsp;zmizí.
-            </div>
-          </li>
+      </figure>
+    </div>
+
+    <div class="frow frow-flip reveal">
+      <div>
+        <p class="s-eyebrow">Doklady</p>
+        <h3>Nic nepřepisujete, jen pošlete</h3>
+        <p>Faktury, účtenky i&nbsp;dobropisy se přečtou samy, originál zůstává vedle přečtených údajů. Když k&nbsp;platbě na účtu doklad chybí, portál vám ji ukáže a&nbsp;doklad nahrajete rovnou k&nbsp;ní.</p>
+        <ul class="check-list">
+          <li>PDF, fotka i&nbsp;elektronická faktura ISDOC</li>
+          <li>Záloha, daňový doklad k&nbsp;platbě a&nbsp;konečná faktura jako jeden řetězec, aby DPH nebyla dvakrát</li>
+          <li>Archiv všech dokladů s&nbsp;originály a&nbsp;vyhledáváním</li>
         </ul>
       </div>
-
+      <figure class="shot">
+        <div class="shot-frame">
+          <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>Doklady</span></div>
+          <img src="/img/portal/kancelar-doklady-1600.webp" srcset="/img/portal/kancelar-doklady-900.webp 900w, /img/portal/kancelar-doklady-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 680px" width="1600" height="1000" loading="lazy" alt="Kontrola dokladů: seznam, originál zálohové faktury a přečtené údaje">
+        </div>
+      </figure>
     </div>
 
-    <p class="kp-compare-tagline reveal">
-      Práce s&nbsp;externím CFO bez portálu funguje. <em>S&nbsp;portálem funguje rychleji a&nbsp;spolehlivěji.</em>
-    </p>
+    <div class="frow reveal">
+      <div>
+        <p class="s-eyebrow">Banka</p>
+        <h3>Platby se spárují s&nbsp;fakturami samy</h3>
+        <p>Pohyby na účtu se načtou z&nbsp;banky nebo z&nbsp;výpisu. Platby se symbolem a&nbsp;částkou se spárují samy, nejisté shody přijdou k&nbsp;potvrzení i&nbsp;s&nbsp;důvodem. Faktura je uhrazená, když k&nbsp;ní v&nbsp;bance najdeme platbu.</p>
+        <ul class="check-list">
+          <li>Výpis v&nbsp;jakémkoli běžném formátu, u&nbsp;Fio banky i&nbsp;přímé napojení</li>
+          <li>Platba kartou se najde i&nbsp;k&nbsp;vyfocené účtence</li>
+        </ul>
+      </div>
+      <figure class="shot">
+        <div class="shot-frame">
+          <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>Banka</span></div>
+          <img src="/img/portal/kancelar-banka-1600.webp" srcset="/img/portal/kancelar-banka-900.webp 900w, /img/portal/kancelar-banka-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 680px" width="1600" height="1000" loading="lazy" alt="Banka: platba kartou a navržená účtenka se stejnou částkou k potvrzení">
+        </div>
+      </figure>
+    </div>
+
+    <div class="frow frow-flip reveal">
+      <div>
+        <p class="s-eyebrow">DPH a&nbsp;podání</p>
+        <h3>Kolik a&nbsp;kdy zaplatíte, víte dopředu</h3>
+        <p>DPH po měsících a&nbsp;podklad k&nbsp;přiznání a&nbsp;kontrolnímu hlášení po řádcích se počítají průběžně z&nbsp;potvrzených dokladů. Je vidět, co je podané, co odvedené a&nbsp;co čeká. Přiznání podáme datovou schránkou vaší firmy.</p>
+        <ul class="check-list">
+          <li>DPH, daň z&nbsp;příjmů a&nbsp;odvody za zaměstnance s&nbsp;termíny</li>
+          <li>Upozornění, když platby nemají doklad a&nbsp;DPH nemusí být úplná</li>
+        </ul>
+      </div>
+      <figure class="shot">
+        <div class="shot-frame">
+          <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>Účetnictví · DPH</span></div>
+          <img src="/img/portal/kancelar-dph-1600.webp" srcset="/img/portal/kancelar-dph-900.webp 900w, /img/portal/kancelar-dph-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 680px" width="1600" height="1000" loading="lazy" alt="DPH po měsících a podklad k přiznání a kontrolnímu hlášení po řádcích">
+        </div>
+      </figure>
+    </div>
   </div>
 </section>
 
-<section class="sp-section kp-features-section">
-  <div class="sp-content kp-features-content">
-    <p class="s-eyebrow">Co konkrétně portál umí</p>
-    <h2 class="sp-h2">
-      Osm funkcí, které <em>nahrazují deset Excelů.</em>
-    </h2>
-    <p class="kp-features-lead">
-      Postavil jsem portál pro vlastní práci. Každá funkce řeší konkrétní problém, který jsem viděl u&nbsp;klientů opakovaně. Žádná dekorace, žádné vlajkové features bez použití.
-    </p>
-
-    <div class="kp-features-grid">
-
-      <article class="kp-feature reveal d1">
-        <div class="kp-feature-num">01</div>
-        <h3 class="kp-feature-title">Měsíční reporting bez čekání</h3>
-        <p class="kp-feature-text">
-          Výsledovka, cashflow a&nbsp;doporučení v&nbsp;portálu do 15. dne každého měsíce. Otevřete v&nbsp;telefonu a&nbsp;vidíte aktuální stav · žádné PDF v&nbsp;příloze, žádné stahování.
-        </p>
-        <div class="kp-feature-quote">
-          „Měsíční tržby: 565 800 Kč · EBITDA 12,4 % · Likvidita 1,4 měsíce"
-        </div>
-      </article>
-
-      <article class="kp-feature reveal d2">
-        <div class="kp-feature-num">02</div>
-        <h3 class="kp-feature-title">Cashflow projekce na 12 měsíců</h3>
-        <p class="kp-feature-text">
-          Vidíte, kolik bude na účtě v&nbsp;srpnu 2027. Aktualizuju každý měsíc. Hybrid model kombinuje reálné transakce s&nbsp;plánem podle ramp-up křivky.
-        </p>
-        <div class="kp-feature-quote">
-          „Cash position za 6 měsíců: 1 240 000 Kč · za 12 měsíců: 2 180 000 Kč"
-        </div>
-      </article>
-
-      <article class="kp-feature reveal d1">
-        <div class="kp-feature-num">03</div>
-        <h3 class="kp-feature-title">„Co když...?" simulátor</h3>
-        <p class="kp-feature-text">
-          Slider „přidat klienta", slider „změnit ceny o&nbsp;%", slider „snížit náklady". Posunete a&nbsp;okamžitě vidíte dopad na EBITDA, break-even a&nbsp;cashflow. Rozhodnutí přestávají být věštěním.
-        </p>
-        <div class="kp-feature-quote">
-          „Aktuální EBITDA: 85 000 Kč → Nová EBITDA: 132 000 Kč → Rozdíl: +47 000 Kč"
-        </div>
-      </article>
-
-      <article class="kp-feature reveal d2">
-        <div class="kp-feature-num">04</div>
-        <h3 class="kp-feature-title">Český daňový kalendář</h3>
-        <p class="kp-feature-text">
-          Portál podle vaší právní formy a&nbsp;plátcovství DPH sám generuje termíny · DPH, daň z&nbsp;příjmů, sociální, zdravotní. Brzy splatné svítí.
-        </p>
-        <div class="kp-feature-quote">
-          „Daň z&nbsp;příjmů · záloha Q2 · 15. června · 87 500 Kč · BRZY"
-        </div>
-      </article>
-
-      <article class="kp-feature reveal d1">
-        <div class="kp-feature-num">05</div>
-        <h3 class="kp-feature-title">Měsíční plán vs. realita</h3>
-        <p class="kp-feature-text">
-          Naimportujete bankovní výpis CSV a&nbsp;portál sám spáruje očekávané příjmy s&nbsp;tím, co reálně přišlo. Vidíte přesné procento splnění a&nbsp;kde se odchýlilo nejvíc.
-        </p>
-        <div class="kp-feature-quote">
-          „23 % uzavřeno · 8 z&nbsp;12 položek · 2 přeskočeno · Odchylka: −2 100 Kč"
-        </div>
-      </article>
-
-      <article class="kp-feature reveal d2">
-        <div class="kp-feature-num">06</div>
-        <h3 class="kp-feature-title">Chat se mnou v&nbsp;aplikaci</h3>
-        <p class="kp-feature-text">
-          Otázka v&nbsp;9 večer? Pošlete ji v&nbsp;portálu. Odpovídám obvykle do 24 hodin, většinou dřív. Historie chatu zůstává navždy · i&nbsp;za tři roky najdete, co jsme řešili v&nbsp;lednu.
-        </p>
-        <div class="kp-feature-quote">
-          „Josef Kliment · Váš finanční ředitel · online"
-        </div>
-      </article>
-
-      <article class="kp-feature reveal d1">
-        <div class="kp-feature-num">07</div>
-        <h3 class="kp-feature-title">Dokumenty na jednom místě</h3>
-        <p class="kp-feature-text">
-          Účetní podklady, smlouvy, daňová přiznání, výkazy. Pět složek default, vlastní složky podle potřeby. Když přijde kupec firmy za 3 roky, máte data room připravený z&nbsp;minuty.
-        </p>
-        <div class="kp-feature-quote">
-          „12 souborů v&nbsp;5 složkách · Účetní podklady · Faktury · Smlouvy · Daňové přiznání"
-        </div>
-      </article>
-
-      <article class="kp-feature reveal d2">
-        <div class="kp-feature-num">08</div>
-        <h3 class="kp-feature-title">Export do Excelu a&nbsp;PDF</h3>
-        <p class="kp-feature-text">
-          Když potřebujete data ven · pro banku, pro investora, pro účetní · vyexportujete XLSX nebo PDF jedním kliknutím. Všechny taby, všechna období, žádné přerovnávání.
-        </p>
-        <div class="kp-feature-quote">
-          „Export Excel: 4 listy · Souhrn · Ledger · Faktury vydané · Faktury přijaté"
-        </div>
-      </article>
-
-    </div>
-
-    <p class="kp-features-foot reveal">
-      Plus desítky drobností, které vidíte až při běžné práci · auto-save toast, year selector u&nbsp;víceletých dat, runway kalkulačka, scénáře 5/10/15/20 klientů, doughnut grafy složení tržeb, what-if simulace investic.
-    </p>
+<!-- DALŠÍ MODULY -->
+<section class="sp-section" aria-labelledby="dalsi-h">
+  <div class="sp-content">
+    <p class="s-eyebrow">A&nbsp;dál</p>
+    <h2 class="sp-h2" id="dalsi-h">Všechno ostatní, co k&nbsp;účetnictví patří</h2>
+    <ul class="mods reveal">
+      <li><strong>Asistent účetní</strong>Zeptáte se česky, třeba „kolik jsme letos zaplatili za pohonné hmoty“. Odpoví z&nbsp;vašich dokladů, banky a&nbsp;DPH.</li>
+      <li><strong>Zprávy a&nbsp;dotazy</strong>Zprávy s&nbsp;účetní přímo v&nbsp;portálu. Dotaz k&nbsp;dokladu je u&nbsp;dokladu, odpovědět jde i&nbsp;z&nbsp;e-mailu.</li>
+      <li><strong>Mzdy</strong>Podklady z&nbsp;mzdového programu zkontrolované a&nbsp;zaúčtované, odvody a&nbsp;výplaty s&nbsp;termíny v&nbsp;přehledu.</li>
+      <li><strong>V&nbsp;mobilu</strong>Bez instalace aplikace: přehled, fotka dokladu rovnou do portálu, zprávy s&nbsp;účetní.</li>
+      <li><strong>Připomínky podkladů</strong>Když doklady do termínu nepřijdou, portál vám může sám připomenout, co chybí.</li>
+      <li><strong>Finanční řízení</strong>Když máte objednané <a class="text-link" href="/sluzby/cfo-na-volne-noze/">finanční řízení</a> nebo <a class="text-link" href="/sluzby/valuace/">valuaci</a>, najdete reporty a&nbsp;výstupy tady, nad stejnými čísly.</li>
+    </ul>
   </div>
 </section>
 
-<section class="sp-section kp-timeline-section">
-  <div class="sp-content kp-timeline-content">
-    <p class="s-eyebrow">Jak to probíhá v&nbsp;čase</p>
-    <h2 class="sp-h2">
-      Od podpisu po měsíční rytmus <em>za 30 dní.</em>
-    </h2>
-    <p class="kp-timeline-lead">
-      Naimportuju vaše data, postavím dashboard na míru a&nbsp;do dvou týdnů máte první report v&nbsp;ruce. Pak se posouváme do pravidelného rytmu · měsíční report, kvartální schůzka, chat průběžně.
-    </p>
-
-    <div class="kp-timeline">
-
-      <article class="kp-tl-item reveal d1">
-        <div class="kp-tl-marker">
-          <div class="kp-tl-dot"></div>
-          <div class="kp-tl-when">Den 1</div>
-          <div class="kp-tl-tag">Onboarding</div>
-        </div>
-        <div class="kp-tl-body">
-          <h3 class="kp-tl-title">Účet v&nbsp;portálu během hodiny od podpisu.</h3>
-          <p class="kp-tl-text">
-            Po podpisu smlouvy a&nbsp;NDA vám založím účet v&nbsp;portálu a&nbsp;pošlu přístupy. Vyplníme spolu základní profil firmy · právní forma, plátce DPH, obor, počet zaměstnanců. Trvá to 5 minut. Hned vidíte prázdný dashboard, který se za týden naplní.
-          </p>
-        </div>
-      </article>
-
-      <article class="kp-tl-item reveal d1">
-        <div class="kp-tl-marker">
-          <div class="kp-tl-dot"></div>
-          <div class="kp-tl-when">Týden 1</div>
-          <div class="kp-tl-tag">Import dat</div>
-        </div>
-        <div class="kp-tl-body">
-          <h3 class="kp-tl-title">Naimportuji vaše data za pár hodin.</h3>
-          <p class="kp-tl-text">
-            Pošlete mi exporty z&nbsp;banky (ČSOB, KB, Air Bank, mBank, cokoli) a&nbsp;z&nbsp;účetního systému (Pohoda, Money S3, FlexiBee). Naimportuji bankovní výpisy a&nbsp;faktury za posledních 12 měsíců. Portál sám kategorizuje a&nbsp;spáruje. Vy nepřepisujete nic ručně.
-          </p>
-        </div>
-      </article>
-
-      <article class="kp-tl-item reveal d1">
-        <div class="kp-tl-marker">
-          <div class="kp-tl-dot"></div>
-          <div class="kp-tl-when">Týden 2</div>
-          <div class="kp-tl-tag">První report</div>
-        </div>
-        <div class="kp-tl-body">
-          <h3 class="kp-tl-title">První kompletní obraz firmy v&nbsp;portálu.</h3>
-          <p class="kp-tl-text">
-            Posunete sliderem cashflow simulátoru, otevřete daňový kalendář, mrknete na valuaci. Sejdeme se online na 60 minut a&nbsp;projdeme to spolu. Identifikujeme 3 až 5 prioritních akcí na první kvartál · konkrétně v&nbsp;Kč, ne obecně.
-          </p>
-        </div>
-      </article>
-
-      <article class="kp-tl-item reveal d1">
-        <div class="kp-tl-marker">
-          <div class="kp-tl-dot"></div>
-          <div class="kp-tl-when">Měsíc 1+</div>
-          <div class="kp-tl-tag">Měsíční rytmus</div>
-        </div>
-        <div class="kp-tl-body">
-          <h3 class="kp-tl-title">Měsíční report do 15. dne, online check, chat průběžně.</h3>
-          <p class="kp-tl-text">
-            Do 15. dne každého měsíce aktualizuji v&nbsp;portálu reporting za uzavřený měsíc. Mrknete v&nbsp;telefonu. Pokud něco není jasné, napíšete v&nbsp;chatu · odpovídám do 24 hodin. Jednou měsíčně online schůzka 60 minut, kvartálně osobně (kde to dává smysl).
-          </p>
-        </div>
-      </article>
-
-      <article class="kp-tl-item reveal d1">
-        <div class="kp-tl-marker">
-          <div class="kp-tl-dot"></div>
-          <div class="kp-tl-when">Měsíc 12+</div>
-          <div class="kp-tl-tag">Dlouhodobé</div>
-        </div>
-        <div class="kp-tl-body">
-          <h3 class="kp-tl-title">Year selector + YoY srovnání + historie navždy.</h3>
-          <p class="kp-tl-text">
-            Po roce má váš portál data za 12 měsíců. Vidíte trend meziročně, YoY srovnání, sezónnost, růst marže. Když za 3 roky přijde kupec firmy, otevřete portál a&nbsp;máte data room z&nbsp;minuty.
-          </p>
-        </div>
-      </article>
-
-    </div>
-
-    <p class="kp-timeline-foot reveal">
-      <strong>Měsíční výpovědní doba.</strong> Pokud po prvním měsíci uvidíte, že nejsem váš člověk, rozcházíme se v&nbsp;dobrém. Žádné dlouhé smlouvy, žádné penále.
-    </p>
+<!-- BEZPEČNOST -->
+<section class="sp-section sp-section-alt" aria-labelledby="bezpecnost-h">
+  <div class="sp-content">
+    <p class="s-eyebrow">Bezpečnost</p>
+    <h2 class="sp-h2" id="bezpecnost-h">Vaše data, pod zámkem a&nbsp;pořád vaše</h2>
+    <ul class="trust reveal">
+      <li><strong>Data v&nbsp;EU</strong>Databáze a&nbsp;soubory jsou v&nbsp;datovém centru ve Frankfurtu. Veškerá komunikace jde šifrovaně.</li>
+      <li><strong>Každá firma vidí jen sebe</strong>Oddělení firem hlídá přímo databáze u&nbsp;každého dotazu, nejen aplikace.</li>
+      <li><strong>Dvoufázové přihlášení</strong>Kód z&nbsp;aplikace v&nbsp;telefonu a&nbsp;záložní kódy pro případ ztráty telefonu.</li>
+      <li><strong>Historie každé změny</strong>Kdo, kdy a&nbsp;co u&nbsp;dokladu nebo platby změnil. Záznamy nejde upravit ani smazat.</li>
+      <li><strong>Denní zálohy</strong>Databáze se zálohuje denně a&nbsp;navíc šifrovaně mimo poskytovatele. Obnova se pravidelně zkouší.</li>
+      <li><strong>Data patří vám</strong>Kdykoli dostanete export všeho: originály dokladů, data v&nbsp;CSV a&nbsp;JSON, zprávy.</li>
+    </ul>
+    <p style="margin-top:28px"><a class="text-link" href="/portal/bezpecnost">Podrobně o&nbsp;zabezpečení portálu</a></p>
   </div>
 </section>
 
-<section class="sp-section kp-faq-section">
-  <div class="sp-content kp-faq-content">
-    <p class="s-eyebrow">Co se ptají majitelé firem nejčastěji</p>
-    <h2 class="sp-h2">
-      Otázky, které dostávám <em>na úvodních schůzkách.</em>
-    </h2>
-    <p class="kp-faq-lead">
-      Deset nejčastějších věcí, které majitelé firem chtějí vědět, než portál začnou používat. Pokud vaši otázku tady nevidíte, napište mi v&nbsp;chatu nebo na úvodní schůzce · odpovím konkrétně k&nbsp;vaší situaci.
-    </p>
-
-    <div class="kp-faq-list">
-
-      <details class="kp-faq-item reveal d1" open>
-        <summary>
-          <span class="kp-faq-q">Je portál v&nbsp;ceně, nebo ho platím zvlášť?</span>
-          <span class="kp-faq-icon" aria-hidden="true"></span>
-        </summary>
-        <div class="kp-faq-a">
-          Portál je v&nbsp;ceně každé spolupráce, jednorázové i&nbsp;měsíční. Když máte CFO (od 15 000 Kč/měsíc), <a href="/sluzby/valuace/">Valuaci</a> (od 9 990 Kč), <a href="/sluzby/firemni-audit/">Audit</a> (14 900 Kč) nebo <a href="/sluzby/startup-kit/">Startup kit</a> (od 14 900 Kč), dostanete přístup automaticky. Žádné samostatné předplatné, žádný setup poplatek navíc.
-        </div>
+<!-- OTÁZKY -->
+<section class="sp-section" aria-labelledby="faq-h">
+  <div class="sp-content">
+    <p class="s-eyebrow">Otázky</p>
+    <h2 class="sp-h2" id="faq-h">Na co se ptají majitelé firem</h2>
+    <div class="faq-list reveal">
+      <details class="faq-item" open>
+        <summary><span class="faq-q">Je portál v&nbsp;ceně, nebo ho platím zvlášť?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-a">Portál je v&nbsp;ceně každé spolupráce, u&nbsp;<a href="/sluzby/ucetnictvi/">účetnictví</a> i&nbsp;u&nbsp;<a href="/sluzby/cfo-na-volne-noze/">finančního řízení</a>. Žádné samostatné předplatné ani poplatek za zřízení.</div>
       </details>
-
-      <details class="kp-faq-item reveal d1">
-        <summary>
-          <span class="kp-faq-q">Co když nemám účetnictví v&nbsp;Pohodě, ale v&nbsp;něčem jiném?</span>
-          <span class="kp-faq-icon" aria-hidden="true"></span>
-        </summary>
-        <div class="kp-faq-a">
-          Importuji z&nbsp;Pohody, Money S3, FlexiBee, ABRA Flexi i&nbsp;z&nbsp;čistých CSV. Pokud máte něco exotického, mrkneme na export. Pro 95&nbsp;% případů funguje import z&nbsp;CSV bankovních výpisů (ČSOB, KB, Air Bank, mBank, Fio, Raiffeisen, Revolut Business) bez ohledu na účetní systém.
-        </div>
+      <details class="faq-item">
+        <summary><span class="faq-q">Jak doklady posílám?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-a">Přeposláním e-mailem na sběrnou adresu vaší firmy, nebo nahráním v&nbsp;portálu, třeba jako fotku z&nbsp;mobilu. Doklad k&nbsp;platbě, u&nbsp;které chybí, nahrajete rovnou k&nbsp;ní.</div>
       </details>
-
-      <details class="kp-faq-item reveal d1">
-        <summary>
-          <span class="kp-faq-q">Funguje portál v&nbsp;mobilu, nebo jen v&nbsp;počítači?</span>
-          <span class="kp-faq-icon" aria-hidden="true"></span>
-        </summary>
-        <div class="kp-faq-a">
-          Funguje plnohodnotně v&nbsp;mobilu i&nbsp;na desktopu. Otevřete v&nbsp;Safari nebo Chromu na telefonu a&nbsp;všechny taby fungují stejně jako v&nbsp;počítači. Cashflow, výsledovka, daňový kalendář, chat, dokumenty. Nepotřebujete žádnou aplikaci ze store.
-        </div>
+      <details class="faq-item">
+        <summary><span class="faq-q">Musím si něco instalovat?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-a">Ne. Portál běží v&nbsp;prohlížeči v&nbsp;mobilu i&nbsp;v&nbsp;počítači. První přihlášení projdeme spolu.</div>
       </details>
-
-      <details class="kp-faq-item reveal d1">
-        <summary>
-          <span class="kp-faq-q">Jak je to s&nbsp;přihlášením a&nbsp;bezpečností dat?</span>
-          <span class="kp-faq-icon" aria-hidden="true"></span>
-        </summary>
-        <div class="kp-faq-a">
-          Přihlášení e-mailem a&nbsp;heslem přes Supabase Auth (stejná infrastruktura, kterou používají i&nbsp;banky a&nbsp;fintech firmy). Data jsou uložena v&nbsp;EU (Frankfurt), šifrovaná na úrovni databáze, zálohovaná denně. Každý klient vidí pouze vlastní data, Row-Level Security na databázové úrovni.
-        </div>
+      <details class="faq-item">
+        <summary><span class="faq-q">Kdo doklady čte, umělá inteligence?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-a">Doklady čte model Claude od společnosti Anthropic. Dostane jen samotný soubor a&nbsp;pokyny, k&nbsp;ničemu dalšímu přístup nemá. Každý doklad pak projdou automatické kontroly a&nbsp;potvrdí ho účetní.</div>
       </details>
-
-      <details class="kp-faq-item reveal d1">
-        <summary>
-          <span class="kp-faq-q">Co když nejsem technický typ? Naučím se v&nbsp;tom?</span>
-          <span class="kp-faq-icon" aria-hidden="true"></span>
-        </summary>
-        <div class="kp-faq-a">
-          Portál jsem stavěl pro majitele firem, ne pro IT lidi. Cashflow je graf s&nbsp;posuvníkem, výsledovka je tabulka, chat je chat. Pokud zvládnete e-mail a&nbsp;internetové bankovnictví, zvládnete portál. První přihlášení vám projdeme spolu, trvá to 15 minut.
-        </div>
+      <details class="faq-item">
+        <summary><span class="faq-q">Kde jsou moje data a&nbsp;kdo je vidí?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-a">Databáze a&nbsp;soubory jsou v&nbsp;datovém centru ve Frankfurtu (EU). Každá firma vidí jen svá data a&nbsp;hlídá to přímo databáze. Přihlášení si můžete zabezpečit dvoufázově kódem z&nbsp;telefonu.</div>
       </details>
-
-      <details class="kp-faq-item reveal d1">
-        <summary>
-          <span class="kp-faq-q">Můžu si portál nejdřív prohlédnout, než se rozhodnu?</span>
-          <span class="kp-faq-icon" aria-hidden="true"></span>
-        </summary>
-        <div class="kp-faq-a">
-          Na úvodní schůzce vám portál ukážu naživo na svém účtu. Projedeme cashflow, výsledovku, chat, daňový kalendář. Uvidíte konkrétní data konkrétního klienta (s&nbsp;jeho svolením a&nbsp;anonymizovaná) a&nbsp;poznáte, jestli vám to sedí dřív, než cokoli podepíšete.
-        </div>
+      <details class="faq-item">
+        <summary><span class="faq-q">Co se stane s&nbsp;daty, když spolupráci ukončíme?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+        <div class="faq-a">Dostanete export všech dat: originály dokladů, data v&nbsp;CSV a&nbsp;JSON a&nbsp;zprávy. Na vaši žádost pak firmu v&nbsp;portálu úplně smažeme.</div>
       </details>
-
-      <details class="kp-faq-item reveal d1">
-        <summary>
-          <span class="kp-faq-q">Co když chci portál, ale nepotřebuji žádnou ze služeb?</span>
-          <span class="kp-faq-icon" aria-hidden="true"></span>
-        </summary>
-        <div class="kp-faq-a">
-          Portál samostatně bez služby nenabízím. Není to SaaS produkt, je to nástroj, kterým s&nbsp;vámi pracuji. Bez měsíčního reportingu, valuace nebo auditu by byl portál prázdný dashboard. Nejmenší vstup je jednorázový <a href="/sluzby/firemni-audit/">Firemní audit</a> od 14 900 Kč nebo <a href="/sluzby/startup-kit/">Startup kit</a> od 14 900 Kč.
-        </div>
-      </details>
-
-      <details class="kp-faq-item reveal d1">
-        <summary>
-          <span class="kp-faq-q">Co se stane s&nbsp;daty, když ukončíme spolupráci?</span>
-          <span class="kp-faq-icon" aria-hidden="true"></span>
-        </summary>
-        <div class="kp-faq-a">
-          Před ukončením vám pošlu kompletní export všech dat: výkazy, cashflow, historii chatu, dokumenty. Buď XLSX a&nbsp;PDF, nebo strojový JSON pro nového finančního partnera. Účet v&nbsp;portálu zůstává aktivní ještě 90 dní pro případné dotazy. Pak data podle vašeho přání buď archivuji, nebo smazávám.
-        </div>
-      </details>
-
-      <details class="kp-faq-item reveal d1">
-        <summary>
-          <span class="kp-faq-q">Je portál opravdu v&nbsp;ceně auditu za 14 900 Kč?</span>
-          <span class="kp-faq-icon" aria-hidden="true"></span>
-        </summary>
-        <div class="kp-faq-a">
-          Ano. I&nbsp;u&nbsp;jednorázového <a href="/sluzby/firemni-audit/">Firemního auditu</a> (14 900 Kč) nebo <a href="/sluzby/startup-kit/">Startup kitu</a> (14 900 Kč) dostanete přístup do portálu, všechny dashboardy, dokumenty, chat. Liší se rozsah dat: u&nbsp;jednorázovky nahrávám historii a&nbsp;předávám výstup, u&nbsp;CFO spolupráce aktualizuji každý měsíc.
-        </div>
-      </details>
-
-      <details class="kp-faq-item reveal d1">
-        <summary>
-          <span class="kp-faq-q">Jak je to s&nbsp;GDPR a&nbsp;zpracováním dat?</span>
-          <span class="kp-faq-icon" aria-hidden="true"></span>
-        </summary>
-        <div class="kp-faq-a">
-          Jsem zpracovatel vašich dat na základě smlouvy o&nbsp;zpracování osobních údajů, která je součástí každé spolupráce. Data uložena v&nbsp;EU, neprodávám je, neposkytuji třetím stranám, kromě případů, kdy mi to ukládá zákon (FÚ, ČSSZ při kontrole, ale to byste řešili stejně tak v&nbsp;Pohodě).
-        </div>
-      </details>
-
     </div>
+  </div>
+</section>
 
-    <p class="kp-faq-foot reveal">
-      <strong>Vaše otázka tady není?</strong> Napište mi na <a href="mailto:kliment.josef@email.cz">kliment.josef@email.cz</a> nebo si rovnou domluvte úvodní schůzku, projdeme to konkrétně k&nbsp;vaší situaci.
-    </p>
+<section class="sp-cta-band">
+  <div class="sp-cta-inner reveal">
+    <h2>Chcete portál vidět naživo?</h2>
+    <p>Na úvodní schůzce ho ukážu na ukázkové firmě a&nbsp;projdeme, jak by fungoval u&nbsp;vás. Vedete účetní kancelář? <a class="text-link" href="/pro-ucetni-kancelare/">Kliments pro kanceláře</a>.</p>
+    <a href="/kontakt/" class="btn-rose">Domluvit úvodní schůzku</a>
   </div>
 </section>
 

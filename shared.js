@@ -10,6 +10,7 @@
   const links = [
     { href: '/#sluzby', label: 'Služby' },
     { href: '/klientsky-portal/', label: 'Portál', long: 'Klientský portál' },
+    { href: '/pro-ucetni-kancelare/', label: 'Pro kanceláře', long: 'Pro účetní kanceláře' },
     { href: '/o-mne/', label: 'O mně' },
     { href: '/blog/', label: 'Blog', menuOnly: true },
     { href: '/kontakt/', label: 'Kontakt' },
@@ -107,6 +108,7 @@
               <ul>
                 <li><a href="/kalkulacka/hpp-nebo-osvc/">Kalkulačka HPP, nebo OSVČ</a></li>
                 <li><a href="/klientsky-portal/">Klientský portál</a></li>
+                <li><a href="/pro-ucetni-kancelare/">Pro účetní kanceláře</a></li>
                 <li><a href="/blog/">Blog</a></li>
                 <li><a href="/12-chyb/">12 chyb (PDF zdarma)</a></li>
               </ul>
@@ -148,4 +150,28 @@
     }, { rootMargin: '0px 0px -6% 0px', threshold: 0.01 });
     els.forEach((el) => io.observe(el));
   }
+})();
+
+/* Prohlídka portálu: záložky (bez JS se všechny části ukážou pod sebou) */
+(function () {
+  document.querySelectorAll('[data-tour]').forEach((tour) => {
+    const tabs = Array.from(tour.querySelectorAll('[role="tab"]'));
+    const vyber = (t, fokus) => {
+      tabs.forEach((x) => {
+        const on = x === t;
+        x.setAttribute('aria-selected', String(on));
+        x.tabIndex = on ? 0 : -1;
+        const panel = document.getElementById(x.getAttribute('aria-controls'));
+        if (panel) panel.classList.toggle('is-active', on);
+      });
+      if (fokus) t.focus();
+    };
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => vyber(t));
+      t.addEventListener('keydown', (e) => {
+        const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+        if (d) { e.preventDefault(); vyber(tabs[(i + d + tabs.length) % tabs.length], true); }
+      });
+    });
+  });
 })();
