@@ -1102,3 +1102,9 @@ a.whyme-card .whyme-card-name::after { content: ' ↗'; font-family: var(--font-
   .mods, .flow { grid-template-columns: minmax(0, 1fr); }
   .tour-tab { font-size: 14px; padding: 8px 14px; }
 }
+.shot picture { display: block; }
+@media (max-width: 600px) {
+  .shot-frame { max-width: 360px; }
+  .shot .shot-bar span { display: none; }
+}
+.mods a { color: var(--rose-deep); text-decoration: underline; text-underline-offset: 2px; }
