@@ -997,14 +997,50 @@ a.whyme-card .whyme-card-name::after { content: ' ↗'; font-family: var(--font-
 .shot figcaption { font-size: 13px; line-height: 1.45; color: var(--muted); margin-top: 12px; }
 :is(.home-hero, .subpage-hero, .section-dark) .shot figcaption { color: var(--on-dark-muted); }
 
-/* telefon v úvodu */
+/* telefon v úvodu: moderní telefon s kovovým rámem */
 .phone {
-  position: absolute; left: 0; bottom: 0; width: 42%; max-width: 200px; margin: 0;
-  border: 7px solid #0d0a09; border-radius: 30px; overflow: hidden; background: #fff;
-  box-shadow: 0 34px 70px -24px rgba(0,0,0,0.75), 0 0 0 1px rgba(255,255,255,0.12);
+  position: absolute; left: 0; bottom: 0; width: 42%; max-width: 206px; margin: 0;
+  container-type: inline-size;
+  padding: 2.4px; border-radius: 15.5% / 7.1%;
+  background: linear-gradient(145deg, #c9c4bd 0%, #8e8983 22%, #5f5b57 48%, #a19c95 72%, #d6d1ca 100%);
+  box-shadow: 0 40px 80px -28px rgba(0,0,0,0.8), 0 12px 30px -12px rgba(0,0,0,0.5), inset 0 0 0 0.6px rgba(255,255,255,0.35);
   animation: floatY 7s ease-in-out infinite;
 }
-.phone img { display: block; width: 100%; height: auto; }
+/* boční tlačítka */
+.phone::before, .phone::after { content: ""; position: absolute; width: 2.4px; border-radius: 2px; }
+.phone::before {
+  left: -2px; top: 16%; height: 25%;
+  background: linear-gradient(to bottom, #9c978f 0 14%, transparent 14% 28%, #9c978f 28% 60%, transparent 60% 68%, #9c978f 68% 100%);
+}
+.phone::after { right: -2px; top: 26%; height: 13%; background: #9c978f; }
+.phone-screen {
+  position: relative; display: flex; flex-direction: column;
+  aspect-ratio: 9 / 19.5; overflow: hidden;
+  border: 3.4cqw solid #050505; border-radius: 14cqw;
+  background: #faf5ee;
+}
+.phone-status {
+  position: relative; flex: 0 0 auto; height: 13cqw;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1.5cqw 7cqw 0 9cqw;
+  color: #1a1412; background: #faf5ee;
+  font-family: -apple-system, "SF Pro Text", var(--font-sans); font-weight: 600; font-size: 5.6cqw; letter-spacing: -0.01em;
+}
+.phone-island {
+  position: absolute; left: 50%; top: 2.6cqw; transform: translateX(-50%);
+  width: 30cqw; height: 8.6cqw; border-radius: 6cqw; background: #000;
+}
+.phone-icons { display: inline-flex; align-items: center; gap: 1.5cqw; }
+.phone-icons svg { height: 3.6cqw; width: auto; fill: currentColor; }
+.phone-screen img { display: block; flex: 1 1 auto; min-height: 0; width: 100%; height: auto; object-fit: cover; object-position: top; }
+.phone-screen::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 22%;
+  background: linear-gradient(to bottom, rgba(250,245,238,0), #faf5ee 70%);
+}
+.phone-home { z-index: 1;
+  position: absolute; left: 50%; bottom: 2.2cqw; transform: translateX(-50%);
+  width: 36cqw; height: 1.5cqw; border-radius: 1cqw; background: rgba(26,20,18,0.85);
+}
 .phone-note { position: absolute; left: 0; bottom: -30px; font-size: 12px; color: var(--on-dark-muted); white-space: nowrap; }
 @media (prefers-reduced-motion: reduce) { .phone { animation: none; } }
 
